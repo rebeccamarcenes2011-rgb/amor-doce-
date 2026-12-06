@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doce Amor - Coleções de Roupas Femininas</title>
+    <meta name="description" content="Explore nossas coleções exclusivas de roupas para academia e praia. Encontre as peças perfeitas para realçar sua beleza e conforto.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .header {
+            background: var(--primary-color) !important;
+        }
+        .header.scrolled {
+            background: var(--primary-color) !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Doce Amor</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="doce-amor.html" class="nav-link active">Doce Amor</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="servicos.html" class="nav-link">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contato.html" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nossas Coleções</h1>
+            <p>Descubra peças únicas que combinam estilo, conforto e qualidade</p>
+        </div>
+    </section>
+
+    <!-- Academia Collection -->
+    <section class="collection-section">
+        <div class="container">
+            <div class="collection-header">
+                <h2 class="collection-title">
+                    <i class="fas fa-dumbbell"></i>
+                    Academia
+                </h2>
+                <p class="collection-description">Roupas fitness que combinam performance e estilo para seus treinos</p>
+            </div>
+            
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel" id="academia-carousel">
+                        <!-- PRODUTO 1 - ACADEMIA: Legging Preto -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto do Legging Preto -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto do Legging Preto -->
+                                <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=500&fit=crop&crop=center" alt="Legging Preto Academia">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Legging Preto', 89.90, 'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Legging Preto</h3>
+                                <p class="product-price">R$ 89,90</p>
+                                <div class="product-variants">
+                                    <span class="variant-label">Cores:</span>
+                                    <div class="color-options">
+                                        <span class="color-option active" style="background: #000;" title="Preto"></span>
+                                        <span class="color-option" style="background: #1E40AF;" title="Azul"></span>
+                                        <span class="color-option" style="background: #DC2626;" title="Vermelho"></span>
+                                        <span class="color-option" style="background: #F3F4F6;" title="Branco"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 2 - ACADEMIA: Top Esportivo Rosa -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto do Top Esportivo Rosa -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto do Top Esportivo Rosa -->
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=500&fit=crop&crop=center" alt="Top Esportivo Rosa">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Top Esportivo Rosa', 69.90, 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Top Esportivo Rosa</h3>
+                                <p class="product-price">R$ 69,90</p>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 3 - ACADEMIA: Shorts Academia -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto do Shorts Academia -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto do Shorts Academia -->
+                                <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=500&fit=crop&crop=center" alt="Shorts Academia">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Shorts Academia', 59.90, 'https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Shorts Academia</h3>
+                                <p class="product-price">R$ 59,90</p>
+                                <div class="product-variants">
+                                    <span class="variant-label">Cores:</span>
+                                    <div class="color-options">
+                                        <span class="color-option active" style="background: #1E40AF;" title="Azul"></span>
+                                        <span class="color-option" style="background: #000;" title="Preto"></span>
+                                        <span class="color-option" style="background: #DC2626;" title="Vermelho"></span>
+                                        <span class="color-option" style="background: #059669;" title="Verde"></span>
+                                        <span class="color-option" style="background: #F3F4F6;" title="Branco"></span>
+                                        <span class="color-option" style="background: #7C3AED;" title="Roxo"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 4 - ACADEMIA: Conjunto Fitness -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto do Conjunto Fitness -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto do Conjunto Fitness -->
+                                <img src="https://images.unsplash.com/photo-1544966503-7cc4bb7a6a5c?w=400&h=500&fit=crop&crop=center" alt="Conjunto Fitness">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Conjunto Fitness', 149.90, 'https://images.unsplash.com/photo-1544966503-7cc4bb7a6a5c?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Conjunto Fitness</h3>
+                                <p class="product-price">R$ 149,90</p>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 5 - ACADEMIA: Regata Academia -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto da Regata Academia -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto da Regata Academia -->
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=500&fit=crop&crop=center" alt="Regata Academia">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Regata Academia', 79.90, 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Regata Academia</h3>
+                                <p class="product-price">R$ 79,90</p>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 6 - ACADEMIA: Calça Moletom -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto da Calça Moletom -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto da Calça Moletom -->
+                                <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=500&fit=crop&crop=center" alt="Calça Moletom">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Calça Moletom', 99.90, 'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Calça Moletom</h3>
+                                <p class="product-price">R$ 99,90</p>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 7 - ACADEMIA: Top Cropped -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto do Top Cropped -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto do Top Cropped -->
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=500&fit=crop&crop=center" alt="Top Cropped">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Top Cropped', 79,90, 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Top Cropped</h3>
+                                <p class="product-price">R$ 79,90</p>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 8 - ACADEMIA: Legging Estampada -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto da Legging Estampada -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto da Legging Estampada -->
+                                <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=500&fit=crop&crop=center" alt="Legging Estampada">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Legging Estampada', 109,90, 'https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Legging Estampada</h3>
+                                <p class="product-price">R$ 109,90</p>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 9 - ACADEMIA: Jaqueta Esportiva -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto da Jaqueta Esportiva -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto da Jaqueta Esportiva -->
+                                <img src="https://images.unsplash.com/photo-1544966503-7cc4bb7a6a5c?w=400&h=500&fit=crop&crop=center" alt="Jaqueta Esportiva">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Jaqueta Esportiva', 159,90, 'https://images.unsplash.com/photo-1544966503-7cc4bb7a6a5c?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Jaqueta Esportiva</h3>
+                                <p class="product-price">R$ 159,90</p>
+                            </div>
+                        </div>
+                        
+                        <!-- PRODUTO 10 - ACADEMIA: Shorts de Ciclismo -->
+                        <!-- SUBSTITUIR IMAGEM: Substitua a URL abaixo pela sua foto do Shorts de Ciclismo -->
+                        <!-- DIMENSÕES RECOMENDADAS: 400x500px (proporção 4:5) -->
+                        <!-- FORMATO: JPG, PNG ou WebP -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua foto do Shorts de Ciclismo -->
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=500&fit=crop&crop=center" alt="Shorts de Ciclismo">
+                                <div class="product-overlay">
+                                    <!-- 🔄 ATUALIZAR AQUI: Atualize a URL da imagem na função addToCart -->
+                                    <button class="btn btn-primary" onclick="addToCart('Shorts de Ciclismo', 89,90, 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=500&fit=crop&crop=center')">Adicionar ao Carrinho</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Shorts de Ciclismo</h3>
+                                <p class="product-price">R$ 89,90</p>
+                                <div class="product-variants">
+                                    <span class="variant-label">Cores:</span>
+                                    <div class="color-options">
+                                        <span class="color-option active" style="background: #000;" title="Preto"></span>
+                                        <span class="color-option" style="background: #1E40AF;" title="Azul"></span>
+                                        <span class="color-option" styl
