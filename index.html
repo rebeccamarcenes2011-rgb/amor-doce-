@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doce Amor - Roupas Femininas para Academia e Praia</title>
+    <meta name="description" content="Doce Amor - Loja especializada em roupas femininas para academia e praia. Encontre as melhores peças fitness e biquínis com estilo e qualidade.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .header {
+            background: var(--primary-color) !important;
+        }
+        .header.scrolled {
+            background: var(--primary-color) !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Doce Amor</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="doce-amor.html" class="nav-link">Doce Amor</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="servicos.html" class="nav-link">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contato.html" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Doce Amor</h1>
+            <p class="hero-subtitle">Roupas femininas que combinam estilo, conforto e qualidade</p>
+            <p class="hero-description">Descubra nossa coleção exclusiva de roupas para academia e praia, criadas especialmente para realçar sua beleza natural.</p>
+            <div class="hero-buttons">
+                <a href="doce-amor.html" class="btn btn-primary">Ver Coleções</a>
+                <a href="contato.html" class="btn btn-secondary">Entre em Contato</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- HERO IMAGE - IMAGEM PRINCIPAL DA PÁGINA INICIAL -->
+            <!-- SUBSTITUIR IMAGEM: Substitua o placeholder abaixo pela sua foto principal da loja -->
+            <!-- DIMENSÕES RECOMENDADAS: 400x400px (proporção 1:1) ou 600x400px (proporção 3:2) -->
+            <!-- FORMATO: JPG, PNG ou WebP -->
+            <!-- SUGESTÃO: Foto de uma modelo usando suas roupas ou logo da loja -->
+            <div class="hero-placeholder">
+                <!-- 🔄 SUBSTITUIR AQUI: Coloque sua imagem principal da loja -->
+                <!-- Exemplo: <img src="sua-imagem-principal.jpg" alt="Doce Amor - Loja de Roupas Femininas" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;"> -->
+                <i class="fas fa-heart"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Por que escolher a Doce Amor?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Roupas para Academia</h3>
+                    <p>Peças fitness confortáveis e elegantes para seus treinos, com tecnologia que transpira e modela o corpo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3>Moda Praia</h3>
+                    <p>Biquínis e saídas de praia exclusivas que combinam estilo, proteção solar e máxima elegância.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Receba suas peças favoritas em casa com entrega rápida e segura em todo o Brasil.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Consultoria de Estilo</h3>
+                    <p>Nossa equipe especializada te ajuda a encontrar o look perfeito para cada ocasião.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronta para se sentir incrível?</h2>
+                <p>Descubra nossa coleção e encontre as peças perfeitas para você</p>
+                <a href="doce-amor.html" class="btn btn-primary">Explorar Coleções</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Doce Amor</h3>
+                    <p>Roupas femininas que realçam sua beleza natural com estilo e qualidade incomparáveis.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="doce-amor.html">Doce Amor</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-phone"></i> (81) 99420-1799</p>
+                    <p><i class="fas fa-envelope"></i> contato@doceamor.com.br</p>
+                    <p><i class="fas fa-map-marker-alt"></i> São Paulo, SP</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Doce Amor. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Carrinho de Compras -->
+    <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Meu Carrinho</h3>
+            <button class="close-cart" onclick="closeCart()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Seu carrinho está vazio</p>
+                <a href="doce-amor.html" class="btn btn-primary">Ver Produtos</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total: R$ <span id="cartTotal">0,00</span></span>
+            </div>
+            <button class="btn btn-primary btn-full" onclick="checkout()">
+                <i class="fab fa-whatsapp"></i> Finalizar no WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
