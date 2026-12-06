@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços - Doce Amor</title>
+    <meta name="description" content="Conheça nossos serviços exclusivos: consultoria de estilo, entrega em domicílio, troca facilitada e muito mais para sua experiência de compra.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .header {
+            background: var(--primary-color) !important;
+        }
+        .header.scrolled {
+            background: var(--primary-color) !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Doce Amor</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="doce-amor.html" class="nav-link">Doce Amor</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="servicos.html" class="nav-link active">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contato.html" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nossos Serviços</h1>
+            <p>Oferecemos uma experiência completa de moda feminina com serviços exclusivos</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-stylist"></i>
+                    </div>
+                    <h3>Consultoria de Estilo</h3>
+                    <p>Nossa equipe de especialistas em moda te ajuda a encontrar o look perfeito para cada ocasião. Agendamos uma consultoria personalizada para entender seu estilo e necessidades.</p>
+                    <ul class="service-features">
+                        <li>Análise de estilo pessoal</li>
+                        <li>Recomendações personalizadas</li>
+                        <li>Dicas de combinações</li>
+                        <li>Consultoria online ou presencial</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Entrega em Domicílio</h3>
+                    <p>Receba suas peças favoritas no conforto da sua casa com entrega rápida e segura. Oferecemos diferentes modalidades de entrega para atender sua necessidade.</p>
+                    <ul class="service-features">
+                        <li>Entrega expressa (24h)</li>
+                        <li>Entrega padrão (2-3 dias úteis)</li>
+                        <li>Rastreamento em tempo real</li>
+                        <li>Entrega gratuita acima de R$ 200</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Troca Facilitada</h3>
+                    <p>Se a peça não ficou como esperado, não se preocupe! Oferecemos troca facilitada em até 30 dias, sem burocracias.</p>
+                    <ul class="service-features">
+                        <li>Troca em até 30 dias</li>
+                        <li>Processo 100% online</li>
+                        <li>Coleta em domicílio</li>
+                        <li>Crédito ou reembolso</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ruler"></i>
+                    </div>
+                    <h3>Guia de Medidas</h3>
+                    <p>Não sabe qual tamanho escolher? Nosso guia de medidas detalhado te ajuda a acertar na escolha do tamanho ideal.</p>
+                    <ul class="service-features">
+                        <li>Tabela de medidas completa</li>
+                        <li>Instruções passo a passo</li>
+                        <li>Suporte via WhatsApp</li>
+                        <li>Garantia de ajuste perfeito</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Programa de Fidelidade</h3>
+                    <p>Seja nossa cliente VIP e ganhe benefícios exclusivos, descontos especiais e acesso antecipado às novas coleções.</p>
+                    <ul class="service-features">
+                        <li>Descontos progressivos</li>
+                        <li>Acesso antecipado</li>
+                        <li>Presentes de aniversário</li>
+                        <li>Frete grátis vitalício</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Nossa equipe está sempre disponível para te ajudar com qualquer dúvida sobre produtos, pedidos ou sugestões de estilo.</p>
+                    <ul class="service-features">
+                        <li>WhatsApp exclusivo</li>
+                        <li>Atendimento 24/7</li>
+                        <li>Suporte especializado</li>
+                        <li>Resposta rápida</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="section-title">Como Funciona</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Escolha suas Peças</h3>
+                        <p>Navegue por nossa coleção e escolha as peças que mais combinam com seu estilo</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Consulte o Guia de Medidas</h3>
+                        <p>Use nosso guia para encontrar o tamanho perfeito ou solicite nossa consultoria</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Finalize seu Pedido</h3>
+                        <p>Complete seu pedido com segurança e escolha a forma de entrega</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Receba e Aproveite</h3>
+                        <p>Receba suas peças e aproveite seu novo look com confiança</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronta para uma experiência única?</h2>
+                <p>Entre em contato conosco e descubra como podemos te ajudar a encontrar seu estilo ideal</p>
+                <a href="contato.html" class="btn btn-primary">Fale Conosco</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Doce Amor</h3>
+                    <p>Roupas femininas que realçam sua beleza natural com estilo e qualidade incomparáveis.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="doce-amor.html">Doce Amor</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-phone"></i> (81) 99420-1799</p>
+                    <p><i class="fas fa-envelope"></i> contato@doceamor.com.br</p>
+                    <p><i class="fas fa-map-marker-alt"></i> São Paulo, SP</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Doce Amor. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Carrinho de Compras -->
+    <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Meu Carrinho</h3>
+            <button class="close-cart" onclick="closeCart()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Seu carrinho está vazio</p>
+                <a href="doce-amor.html" class="btn btn-primary">Ver Produtos</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total: R$ <span id="cartTotal">0,00</span></span>
+            </div>
+            <button class="btn btn-primary btn-full" onclick="checkout()">
+                <i class="fab fa-whatsapp"></i> Finalizar no WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
